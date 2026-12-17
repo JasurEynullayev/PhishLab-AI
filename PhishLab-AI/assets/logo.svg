@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="PhishLab AI logo">
+  <path d="M24 3 6 10v13c0 11 7.6 19.5 18 22 10.4-2.5 18-11 18-22V10L24 3z" fill="#0f1b33" stroke="#22d3ee" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M16 24c2-4.5 5-6.5 8-6.5s6 2 8 6.5c-2 4.5-5 6.5-8 6.5s-6-2-8-6.5z" fill="none" stroke="#e6edf7" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="24" cy="24" r="3.2" fill="#a78bfa"/>
+  <path d="M24 3v7" stroke="#22d3ee" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

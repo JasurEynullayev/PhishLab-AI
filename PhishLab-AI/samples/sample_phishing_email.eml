@@ -1,0 +1,19 @@
+From: "PayPal Support" <security@paypa1-alerts.example.net>
+Reply-To: helpdesk@another-domain.example.org
+Return-Path: <bounce@mailer.example.test>
+To: student@example.test
+Subject: URGENT: Your account will be suspended
+Date: Mon, 1 Jan 2024 10:00:00 +0000
+Message-ID: <test-1@example.test>
+Authentication-Results: mx.example.test; spf=fail smtp.mailfrom=paypa1-alerts.example.net; dkim=none
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+EDUCATIONAL TEST EMAIL - not a real message.
+
+Dear customer,
+
+We detected unusual activity. Please verify your account and confirm your password immediately,
+otherwise your account will be suspended within 24 hours.
+Log in here: http://secure-paypal-login.example.test/verify?id=1
+See the attached invoice.pdf.exe for the outstanding balance and pay now.
